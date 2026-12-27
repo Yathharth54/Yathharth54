@@ -16,11 +16,10 @@ Agent memory, reasoning, and figuring out why things that work once don't work t
 
 ### Outside of work
 
-- Travelling, and taking [photos](https://www.yathharth.dev/frames) along the way
-- Music
-- Cooking, and trying new food
+- Travelling and outdoor adventures, with [photos](https://www.yathharth.dev/frames) and [videos](https://www.yathharth.dev/reels) along the way
+- Cinematography. I love shooting and editing [my own short films](https://www.yathharth.dev/reels)
+- Music, cooking, and trying new cuisines
+- Formula 1. I'm a Ferrari fan, so I've learned patience
 - Science rabbit holes, like [a Minecraft glitch that turned into a physics essay](https://www.yathharth.dev/writing/totem-paradox)
-
----
 
 [![Website](https://img.shields.io/badge/yathharth.dev-E8501C?style=for-the-badge)](https://www.yathharth.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/yathsmk/)
