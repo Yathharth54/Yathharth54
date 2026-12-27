@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Yathharth
+# Hey, I'm Yathharth 👋
 
 I'm an **AI Engineer** based in Mumbai. I build agents at TheAgentic, mostly the kind that have to survive outside a demo.
 
@@ -12,7 +12,7 @@ I'm an **AI Engineer** based in Mumbai. I build agents at TheAgentic, mostly the
 
 ### What I'm currently into
 
-Actively contributing to open source, and figuring out why agents that work once don't work twice.
+Agent memory, reasoning, and actively contributing to open source.
 
 ### Outside of work
 
