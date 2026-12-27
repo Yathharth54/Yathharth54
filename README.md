@@ -1,12 +1,21 @@
-<p><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/3972e91e/hero-dark-sm.svg"><source media="(max-width: 600px)" srcset="assets/3972e91e/hero-light-sm.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/3972e91e/hero-dark.svg"><img src="assets/3972e91e/hero-light.svg" alt="Yathharth Karanjikar. I build AI agents that work in the real world. Senior AI engineer at TheAgentic AI, Mumbai." align="top"></picture><br><!--
---><a href="https://github.com/TheAgenticAI/CortexON"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/3972e91e/cortexon-dark-sm.svg"><source media="(max-width: 600px)" srcset="assets/3972e91e/cortexon-light-sm.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/3972e91e/cortexon-dark.svg"><img src="assets/3972e91e/cortexon-light.svg" alt="CortexON: Agents that research, code and run business workflows together." align="top"></picture></a><br><!--
---><a href="https://github.com/TheAgenticAI/TheAgenticBrowser"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/3972e91e/browser-dark-sm.svg"><source media="(max-width: 600px)" srcset="assets/3972e91e/browser-light-sm.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/3972e91e/browser-dark.svg"><img src="assets/3972e91e/browser-light.svg" alt="TheAgentic Browser: An autonomous agent that uses the web for you." align="top"></picture></a><br><!--
---><a href="https://purser.yathharth.dev/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/3972e91e/purser-dark-sm.svg"><source media="(max-width: 600px)" srcset="assets/3972e91e/purser-light-sm.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/3972e91e/purser-dark.svg"><img src="assets/3972e91e/purser-light.svg" alt="Purser: Finds the exact line in a 1,226-page manual. Used daily by cabin crew." align="top"></picture></a><br><!--
---><a href="https://talos.yathharth.dev/"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/3972e91e/talos-dark-sm.svg"><source media="(max-width: 600px)" srcset="assets/3972e91e/talos-light-sm.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/3972e91e/talos-dark.svg"><img src="assets/3972e91e/talos-light.svg" alt="Talos AI: Writes the tools it’s missing, tests them and keeps them." align="top"></picture></a><br><!--
---><a href="https://www.npmjs.com/package/my-timesheet"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/3972e91e/timesheet-dark-sm.svg"><source media="(max-width: 600px)" srcset="assets/3972e91e/timesheet-light-sm.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/3972e91e/timesheet-dark.svg"><img src="assets/3972e91e/timesheet-light.svg" alt="my-timesheet: Turns a week of Claude Code sessions into a finished timesheet." align="top"></picture></a><br><!--
---><a href="https://github.com/search?q=author%3AYathharth54+is%3Apr+is%3Amerged&amp;type=pullrequests"><picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/3972e91e/opensource-dark-sm.svg"><source media="(max-width: 600px)" srcset="assets/3972e91e/opensource-light-sm.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/3972e91e/opensource-dark.svg"><img src="assets/3972e91e/opensource-light.svg" alt="Open source: Fixes merged in angr, cvxpy, SVF, adk-js, OSWorld, open_clip and others." align="top"></picture></a><br><!--
---><a href="https://www.yathharth.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/3972e91e/website-dark.svg"><img src="assets/3972e91e/website-light.svg" alt="Website" align="top"></picture></a><!--
---><a href="https://www.yathharth.dev/#research"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/3972e91e/research-dark.svg"><img src="assets/3972e91e/research-light.svg" alt="Research" align="top"></picture></a><!--
---><a href="https://www.yathharth.dev/frames"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/3972e91e/frames-dark.svg"><img src="assets/3972e91e/frames-light.svg" alt="Frames" align="top"></picture></a><!--
---><a href="https://www.linkedin.com/in/yathsmk/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/3972e91e/linkedin-dark.svg"><img src="assets/3972e91e/linkedin-light.svg" alt="LinkedIn" align="top"></picture></a><!--
---><a href="https://www.yathharth.dev/resume"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/3972e91e/resume-dark.svg"><img src="assets/3972e91e/resume-light.svg" alt="Resume" align="top"></picture></a></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/call-sign-dark.svg"><img src="assets/call-sign-light.svg" alt="YK in Morse code"></picture>
+
+## Hey, I'm Yathharth
+
+I build AI agents at TheAgentic in Mumbai. Mostly the kind that have to work outside the demo.
+
+### Things I've made
+
+- [CortexON](https://github.com/TheAgenticAI/CortexON), a team of agents that handles research, code and busywork
+- [Purser](https://purser.yathharth.dev/), which finds the right line in a 1,226-page flight safety manual
+- [Talos](https://talos.yathharth.dev/), an agent that writes its own tools
+
+### Lately
+
+Fixing small bugs in [angr](https://github.com/angr/angr/pulls?q=is%3Apr+author%3AYathharth54), [cvxpy](https://github.com/cvxpy/cvxpy/pulls?q=is%3Apr+author%3AYathharth54) and [adk-js](https://github.com/google/adk-js/pulls?q=is%3Apr+author%3AYathharth54).
+
+### Away from the laptop
+
+I take [photos](https://www.yathharth.dev/frames), shoot [short films](https://www.yathharth.dev/reels) and [write](https://www.yathharth.dev/writing) now and then.
+
+Say hi on [LinkedIn](https://www.linkedin.com/in/yathsmk/) or see more at [yathharth.dev](https://www.yathharth.dev).
