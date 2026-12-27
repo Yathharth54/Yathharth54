@@ -4,15 +4,15 @@ I'm an **AI Engineer** based in Mumbai. I build agents at TheAgentic, mostly the
 
 ### Journey so far
 
-- **TheAgentic:** Joined as an intern, stayed to build agents like [CortexON](https://github.com/TheAgenticAI/CortexON) and [TheAgentic Browser](https://github.com/TheAgenticAI/TheAgenticBrowser).
+- **TheAgentic:** Joined as an intern, stayed to build agents like [CortexON](https://github.com/TheAgenticAI/CortexON).
 - **Purser:** Finds the right line in a 1,226-page flight safety manual. [Cabin crew use it daily](https://purser.yathharth.dev/).
 - **Talos:** An agent that [writes its own tools](https://talos.yathharth.dev/) when it's missing one.
-- **Open source:** Fixing small bugs in [angr](https://github.com/angr/angr/pulls?q=is%3Apr+author%3AYathharth54), [cvxpy](https://github.com/cvxpy/cvxpy/pulls?q=is%3Apr+author%3AYathharth54) and [adk-js](https://github.com/google/adk-js/pulls?q=is%3Apr+author%3AYathharth54).
+- **Open source:** Merged fixes in [angr](https://github.com/angr/angr/pulls?q=is%3Apr+author%3AYathharth54), [cvxpy](https://github.com/cvxpy/cvxpy/pulls?q=is%3Apr+author%3AYathharth54) and [adk-js](https://github.com/google/adk-js/pulls?q=is%3Apr+author%3AYathharth54).
 - **Research:** Two papers on getting GANs to draw satellite images, [one](https://ieeexplore.ieee.org/abstract/document/10689946) and [two](https://link.springer.com/article/10.1007/s41870-025-02857-7).
 
 ### What I'm currently into
 
-Agent memory, reasoning, and figuring out why things that work once don't work twice.
+Actively contributing to open source, and figuring out why agents that work once don't work twice.
 
 ### Outside of work
 
