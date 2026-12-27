@@ -1,4 +1,4 @@
-# Hey, I'm Yathharth &nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/call-sign-dark.svg"><img src="assets/call-sign-light.svg" alt="YK in Morse code" width="104" align="absmiddle"></picture>
+# 👋 Hey, I'm Yathharth
 
 I'm an **AI Engineer** based in Mumbai. I build agents at TheAgentic, mostly the kind that have to survive outside a demo.
 
